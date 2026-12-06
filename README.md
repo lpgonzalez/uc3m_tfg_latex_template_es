@@ -51,6 +51,10 @@ latexmk -c        # elimina los ficheros auxiliares
 latexmk -C        # elimina los ficheros auxiliares y el PDF
 ```
 
+El `.latexmkrc` fija `tfg_main.tex` como documento principal. **Si lo
+renombras, cambia también la línea `@default_files` del `.latexmkrc`**; si
+no, `latexmk` a secas seguirá buscando `tfg_main.tex`.
+
 O, sin latexmk:
 
 ```bash

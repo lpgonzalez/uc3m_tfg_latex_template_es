@@ -5,6 +5,16 @@ Todos los cambios destacables de esta plantilla se documentan en este fichero.
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/)
 y la plantilla sigue [Versionado Semántico](https://semver.org/lang/es/).
 
+## [Sin publicar]
+
+### Corregido
+- `latexmk` a secas ya no sale con error: el `.latexmkrc` fija `tfg_main.tex`
+  como documento principal (`@default_files`). Antes compilaba también
+  `tfg_template_info.tex` y `tfg_vars.tex`, que no son documentos sueltos.
+- La declaración de uso de IA enlazaba la guía de datos personales a un
+  documento de Google que no se puede abrir sin permiso. Ahora enlaza la guía
+  publicada por la UC3M.
+
 ## [2.0.1] - 2026-05-25
 
 ### Añadido
