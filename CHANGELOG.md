@@ -5,7 +5,7 @@ Todos los cambios destacables de esta plantilla se documentan en este fichero.
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/)
 y la plantilla sigue [Versionado Semántico](https://semver.org/lang/es/).
 
-## [Sin publicar]
+## [2.0.2] - 2026-12-06
 
 ### Corregido
 - `latexmk` a secas ya no sale con error: el `.latexmkrc` fija `tfg_main.tex`
@@ -14,6 +14,17 @@ y la plantilla sigue [Versionado Semántico](https://semver.org/lang/es/).
 - La declaración de uso de IA enlazaba la guía de datos personales a un
   documento de Google que no se puede abrir sin permiso. Ahora enlaza la guía
   publicada por la UC3M.
+- Al compilar en local con `latexmk`, los capítulos de Acrónimos y Glosario
+  salían vacíos, sin ningún error: el `.latexmkrc` no llamaba a
+  `makeglossaries`. Ahora sí (en Overleaf ya funcionaba). El README lo añade
+  también a la compilación sin latexmk.
+
+### Diferencias conocidas con el PDF compilado en Overleaf
+- Las casillas de la declaración de uso de IA (la vacía, la marcada y la
+  rellena) ahora se pueden extraer como texto del PDF. Es una mejora de
+  accesibilidad, no una regresión.
+- Una dirección de la bibliografía pierde el punto final, probablemente por una
+  versión distinta de biblatex o biber.
 
 ## [2.0.1] - 2026-05-25
 
