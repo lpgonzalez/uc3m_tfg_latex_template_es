@@ -60,6 +60,7 @@ O, sin latexmk:
 ```bash
 lualatex --shell-escape tfg_main
 biber tfg_main
+makeglossaries tfg_main
 lualatex --shell-escape tfg_main
 lualatex --shell-escape tfg_main
 ```
